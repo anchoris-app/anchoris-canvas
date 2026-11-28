@@ -2,11 +2,11 @@
 
 Open a saved Anchoris canvas as Markdown, on any computer with Node.js 24 or later. The command reads one local canvas and writes a summary with its notes, file references, project briefs and labeled connections. You can use it without the Anchoris Mac app, an account or a package installation.
 
-## Why I’m sharing the canvas format
+## Where Canvas fits in Anchoris
 
-A folder can tell me where I put a field note. What I often need when I return to a project is the decision that note informed. On an Anchoris canvas, I can draw that connection myself and give it a name that will still make sense a week later.
+Work can be scattered even when every file is within reach. A report may sit in one folder and the note that explains its conclusion in another. When someone returns to that project, the relationship between those two files is often what makes the work understandable again.
 
-I believe those connections belong to the person who made them, just as the files do. That’s why I’m publishing the format, reader, and exporter. You can open the example in a text editor, see how its connections are stored, and carry them into another tool.
+A canvas is one way Anchoris makes those relationships visible in a local workspace. The example below connects a research question to its field notes. The public format and exporter let you read that connection outside Anchoris and carry it into another tool.
 
 [Explore the Anchoris workspace](https://anchoris.app/product?utm_source=github&utm_medium=referral&utm_campaign=canvas&utm_content=readme_product) · [Read the founder’s note](https://anchoris.app/about?utm_source=github&utm_medium=referral&utm_campaign=canvas&utm_content=readme_founder) · [Get the Mac app](https://anchoris.app/download?utm_source=github&utm_medium=referral&utm_campaign=canvas&utm_content=readme_download) · [Anchoris on GitHub](https://github.com/anchoris-app)
 
