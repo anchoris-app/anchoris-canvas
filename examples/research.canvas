@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "type": "pwo.canvas",
+  "title": "Field notebook",
+  "updatedAt": 1,
+  "nodes": [
+    {
+      "x": 0,
+      "y": 0,
+      "createdAt": 1,
+      "updatedAt": 1,
+      "id": "question",
+      "type": "text",
+      "title": "Which paper dries faster?",
+      "body": "Compare the two sheets after the water test."
+    },
+    {
+      "x": 160,
+      "y": 0,
+      "createdAt": 1,
+      "updatedAt": 1,
+      "id": "results",
+      "type": "file",
+      "title": "Field notes",
+      "filePath": "research/field-notes.md",
+      "fileType": "md"
+    },
+    {
+      "x": 0,
+      "y": 160,
+      "createdAt": 1,
+      "updatedAt": 1,
+      "id": "brief",
+      "type": "brief",
+      "title": "Purchasing brief",
+      "filePath": "briefs/paper.md"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "fromNodeId": "question",
+      "toNodeId": "results",
+      "label": "tested in",
+      "createdAt": 1
+    }
+  ]
+}
