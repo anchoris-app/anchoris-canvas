@@ -2,6 +2,8 @@
 
 Open an issue with a small synthetic canvas, the Markdown you expected, and the result you got. You can contribute examples even if you do not write code. For code changes, add a case in `tests/` and run `npm test` with Node.js 24 or later. Explain the user-visible change and include the acknowledgment below in your pull request.
 
+A useful first contribution is a canvas that helps someone carry a relationship between files into another tool. [Why this matters to Anchoris](https://anchoris.app/about?utm_source=github&utm_medium=referral&utm_campaign=canvas&utm_content=contributing) · [Anchoris on GitHub](https://github.com/anchoris-app).
+
 ## Rights for contributions
 
 You keep copyright in your contribution. To let Anchoris maintain both the public noncommercial edition and its commercial licensing program, code contributions require the following grant. Include the acknowledgment below in your pull request when you intend to grant these rights. A bug report without contributed code or other proposed repository content does not require this grant.
