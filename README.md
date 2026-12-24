@@ -45,3 +45,7 @@ Try a small canvas in two tools or write a reader in another language. If someth
 ## License
 
 The code is source-available under [PolyForm Noncommercial 1.0.0](LICENSE.md). For commercial reuse of the code outside its permitted purposes, obtain separate written permission at [sayhi@anchoris.app](mailto:sayhi@anchoris.app). You retain ownership of your own canvas content.
+
+## Verify, report and build
+
+[Privacy and security](https://anchoris.app/security) · [Developer Preview](https://anchoris.app/developers) · [Private security reports](SECURITY.md) · [Trademark guidance](TRADEMARKS.md). The repository license remains unchanged.
